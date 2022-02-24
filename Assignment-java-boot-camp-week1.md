@@ -36,4 +36,23 @@
 * แสดงข้อมูลของการสั่งซื้อทั้งหมด
 * กรณีที่ลูกค้าเลือกช่องทางการจ่ายเงินด้วยวิธีชำระที่เค้าเตอร์ระบบสามารถแดสงข้อมูลเพื่อให้ลูกค้าชำระเงินผ่านเค้าเตอร์ได้
 
+### **Design**
+จาก Requirement เลยแบ่ง api ออกเป็น 4 ส่วนได้แก่
+1. API ในส่วนของ Customer 
+2. API ในส่วนของ Product
+3. API ในส่วนของ Cart
+4. API ในส่วนของ Payment
+
+### **Architecture**
+ในส่วนของ architecture จะแบ่งออกเป็น layer 3 ส่วนหลักๆได้แก่
+1. Repository 
+2. Service       
+3. Controller
+
+![flow](https://user-images.githubusercontent.com/99636541/155533455-f301b0fd-1eb3-4c4b-9461-ccb0068064cb.png)
+
+โดยหน้าที่ของแต่ละ layer จะทำงานต่างกันดังนี้
+* Repository มีหน้าที่จัดการข้อมูล
+* Service    มีหน้าที่จัดการ Business Logic ต่างๆ
+* Controller มีหน้าที่จัดการในส่วนของ API request response
 
