@@ -30,7 +30,8 @@ CustMock001
 | GET | api/product/listproductbyrecommend | สำหรับดึงข้อมูลสินค้าเพื่อแสดงเป็น Default | 
 
 ตัวอย่าง Request
--
+* 
+
 ตัวอย่าง Json Response
 ```
 {
