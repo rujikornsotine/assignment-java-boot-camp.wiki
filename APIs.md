@@ -469,5 +469,24 @@ CustMock001
 }
 
 ```
+## Error
 
+| Method | Url | Description |
+| --- | --- | --- |
+| all | all | สำหรับจัดการ error | 
 
+ตัวอย่าง Request
+```
+
+``` 
+
+ตัวอย่าง Json Response
+```
+{
+    "timestamp": "2022-02-25T09:55:31.2560409",
+    "status": 417,
+    "errorMessage": "Purchase not found.",
+    "errorCode": "PHE005"
+}
+
+```
