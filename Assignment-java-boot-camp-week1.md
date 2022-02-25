@@ -56,3 +56,8 @@
 * Service    มีหน้าที่จัดการ Business Logic ต่างๆ
 * Controller มีหน้าที่จัดการในส่วนของ API request response
 
+### **การจัดการ error**
+จะใช้การดักจับ Exception โดยจะสร้าง Base Exception ขึ้นมาเพื่อใช้ในการ Handler Exception
+จากนั้น Class Exception ของแต่ละ Service จะ extend Class Base Exception และไป Handler Exception ของตัวเอง
+ถ้ามีการ throw Exception เกิดขึ้น จะ return Error Response ออกไป 
+
